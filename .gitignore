@@ -16,3 +16,9 @@ data/
 .DS_Store
 .vscode/
 
+
+# Local notebook output copies & draft PDFs
+/fig*.png
+kaggle_thumb.png
+*.pdf
+build_and_run_kaggle_sub.py
